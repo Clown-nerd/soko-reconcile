@@ -50,5 +50,4 @@ go vet ./...
 See [architecture](docs/architecture.md), [development plan](docs/roadmap.md), and [contribution notes](CONTRIBUTING.md) for the current design and next milestones.
 
 ## Rights and authorship
-
-The initial scaffold and implementation are AI-assisted. Future contributors should describe their own work accurately in commits and project materials. This repository makes no claim about commercial use, production readiness, or eligibility for any codebase licensing program. A license has not been selected yet.
+Future contributors should describe their own work accurately in commits and project materials. This repository makes no claim about commercial use, production readiness, or eligibility for any codebase licensing program. A license has not been selected yet.
